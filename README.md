@@ -51,7 +51,7 @@ Open your terminal and run the following command:
 
 ```bash
 git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
-cd amazon-clone-starter
+cd Amazon-clone
 ```
 
 ### 2. Install Dependencies
